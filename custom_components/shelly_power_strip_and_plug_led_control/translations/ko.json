@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Shelly 기기(Power Strip Gen4, Plug S 또는 LED 링이 있는 다른 모델)의 로컬 IP 주소를 입력하세요. 이름은 선택 사항입니다.",
+        "data": {
+          "host": "IP 주소",
+          "name": "이름",
+          "password": "비밀번호(선택 사항)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "기기에 연결하지 못했습니다.",
+      "invalid_auth": "인증에 실패했습니다. 비밀번호를 확인하세요."
+    },
+    "abort": {
+      "already_configured": "이 기기는 이미 구성되어 있습니다."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED 색상(켜짐 상태)"
+      },
+      "color_off": {
+        "name": "LED 색상(꺼짐 상태)"
+      },
+      "color_independent": {
+        "name": "릴레이와 무관"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED 야간 모드"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED 야간 밝기"
+      },
+      "power_brightness": {
+        "name": "LED 밝기(전원 모드)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED 야간 모드 시작"
+      },
+      "night_end": {
+        "name": "LED 야간 모드 종료"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED 모드",
+        "state": {
+          "off": "끄기",
+          "power": "전원",
+          "switch": "스위치",
+          "independent": "릴레이와 무관"
+        }
+      }
+    }
+  }
+}

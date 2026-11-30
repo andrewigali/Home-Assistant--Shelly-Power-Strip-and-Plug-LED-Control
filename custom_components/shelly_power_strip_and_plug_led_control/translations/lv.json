@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Ievadiet Shelly ierīces lokālo IP adresi (Power Strip Gen4, Plug S vai cits modelis ar LED gredzenu). Nosaukums nav obligāts.",
+        "data": {
+          "host": "IP adrese",
+          "name": "Nosaukums",
+          "password": "Parole (neobligāti)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Neizdevās izveidot savienojumu ar ierīci.",
+      "invalid_auth": "Autentifikācija neizdevās. Pārbaudiet paroli."
+    },
+    "abort": {
+      "already_configured": "Šī ierīce jau ir konfigurēta."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED krāsa (IESLĒGTS stāvoklis)"
+      },
+      "color_off": {
+        "name": "LED krāsa (IZSLĒGTS stāvoklis)"
+      },
+      "color_independent": {
+        "name": "Neatkarīgs no releja"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED nakts režīms"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED nakts spilgtums"
+      },
+      "power_brightness": {
+        "name": "LED spilgtums (power režīms)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED nakts režīma sākums"
+      },
+      "night_end": {
+        "name": "LED nakts režīma beigas"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED režīms",
+        "state": {
+          "off": "Izslēgts",
+          "power": "Power",
+          "switch": "Slēdzis",
+          "independent": "Neatkarīgs no releja"
+        }
+      }
+    }
+  }
+}

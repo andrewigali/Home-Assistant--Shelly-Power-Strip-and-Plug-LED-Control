@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Shelly cihazının yerel IP adresini girin (Power Strip Gen4, Plug S veya LED halkalı başka bir model). Ad isteğe bağlıdır.",
+        "data": {
+          "host": "IP adresi",
+          "name": "Ad",
+          "password": "Parola (isteğe bağlı)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cihaza bağlanılamadı.",
+      "invalid_auth": "Kimlik doğrulama başarısız. Parolayı kontrol edin."
+    },
+    "abort": {
+      "already_configured": "Bu cihaz zaten yapılandırılmış."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED rengi (AÇIK durumu)"
+      },
+      "color_off": {
+        "name": "LED rengi (KAPALI durumu)"
+      },
+      "color_independent": {
+        "name": "Röleden bağımsız"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED gece modu"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED gece parlaklığı"
+      },
+      "power_brightness": {
+        "name": "LED parlaklığı (power modu)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED gece modu başlangıcı"
+      },
+      "night_end": {
+        "name": "LED gece modu bitişi"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED modu",
+        "state": {
+          "off": "Kapalı",
+          "power": "Power",
+          "switch": "Anahtar",
+          "independent": "Röleden bağımsız"
+        }
+      }
+    }
+  }
+}

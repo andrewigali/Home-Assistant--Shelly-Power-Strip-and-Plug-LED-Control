@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Gib die lokale IP-Adresse des Shelly-Geräts ein (Power Strip Gen4, Plug S oder ein anderes Modell mit LED-Ring). Der Name ist optional.",
+        "data": {
+          "host": "IP-Adresse",
+          "name": "Name",
+          "password": "Passwort (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zum Gerät fehlgeschlagen.",
+      "invalid_auth": "Authentifizierung fehlgeschlagen. Prüfe das Passwort."
+    },
+    "abort": {
+      "already_configured": "Dieses Gerät ist bereits konfiguriert."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED-Farbe (Zustand EIN)"
+      },
+      "color_off": {
+        "name": "LED-Farbe (Zustand AUS)"
+      },
+      "color_independent": {
+        "name": "Relaisunabhängig"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED-Nachtmodus"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED-Nachthelligkeit"
+      },
+      "power_brightness": {
+        "name": "LED-Helligkeit (Power-Modus)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Beginn des LED-Nachtmodus"
+      },
+      "night_end": {
+        "name": "Ende des LED-Nachtmodus"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED-Modus",
+        "state": {
+          "off": "Aus",
+          "power": "Power",
+          "switch": "Schalter",
+          "independent": "Relaisunabhängig"
+        }
+      }
+    }
+  }
+}

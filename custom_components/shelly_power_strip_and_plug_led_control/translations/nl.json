@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Voer het lokale IP-adres van het Shelly-apparaat in (Power Strip Gen4, Plug S of een ander model met ledring). De naam is optioneel.",
+        "data": {
+          "host": "IP-adres",
+          "name": "Naam",
+          "password": "Wachtwoord (optioneel)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan geen verbinding maken met het apparaat.",
+      "invalid_auth": "Authenticatie mislukt. Controleer het wachtwoord."
+    },
+    "abort": {
+      "already_configured": "Dit apparaat is al geconfigureerd."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Ledkleur (AAN-status)"
+      },
+      "color_off": {
+        "name": "Ledkleur (UIT-status)"
+      },
+      "color_independent": {
+        "name": "Onafhankelijk van relais"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Led-nachtmodus"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Led-nachthelderheid"
+      },
+      "power_brightness": {
+        "name": "Ledhelderheid (powermodus)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Start led-nachtmodus"
+      },
+      "night_end": {
+        "name": "Einde led-nachtmodus"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Ledmodus",
+        "state": {
+          "off": "Uit",
+          "power": "Power",
+          "switch": "Schakelaar",
+          "independent": "Onafhankelijk van relais"
+        }
+      }
+    }
+  }
+}

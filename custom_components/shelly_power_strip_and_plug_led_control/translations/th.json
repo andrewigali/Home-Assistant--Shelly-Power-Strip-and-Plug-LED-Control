@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "ป้อนที่อยู่ IP ภายในของอุปกรณ์ Shelly (Power Strip Gen4, Plug S หรือรุ่นอื่นที่มีวงแหวน LED) ชื่อเป็นตัวเลือก",
+        "data": {
+          "host": "ที่อยู่ IP",
+          "name": "ชื่อ",
+          "password": "รหัสผ่าน (ไม่บังคับ)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "เชื่อมต่อกับอุปกรณ์ไม่สำเร็จ",
+      "invalid_auth": "การยืนยันตัวตนล้มเหลว โปรดตรวจสอบรหัสผ่าน"
+    },
+    "abort": {
+      "already_configured": "อุปกรณ์นี้ได้รับการกำหนดค่าแล้ว"
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "สี LED (สถานะเปิด)"
+      },
+      "color_off": {
+        "name": "สี LED (สถานะปิด)"
+      },
+      "color_independent": {
+        "name": "ไม่ขึ้นกับรีเลย์"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "โหมดกลางคืนของ LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "ความสว่างกลางคืนของ LED"
+      },
+      "power_brightness": {
+        "name": "ความสว่าง LED (โหมด power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "เริ่มโหมดกลางคืนของ LED"
+      },
+      "night_end": {
+        "name": "สิ้นสุดโหมดกลางคืนของ LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "โหมด LED",
+        "state": {
+          "off": "ปิด",
+          "power": "Power",
+          "switch": "สวิตช์",
+          "independent": "ไม่ขึ้นกับรีเลย์"
+        }
+      }
+    }
+  }
+}

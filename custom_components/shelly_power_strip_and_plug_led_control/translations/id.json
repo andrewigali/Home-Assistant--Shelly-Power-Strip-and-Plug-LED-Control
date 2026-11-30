@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Masukkan alamat IP lokal perangkat Shelly (Power Strip Gen4, Plug S, atau model lain dengan cincin LED). Nama bersifat opsional.",
+        "data": {
+          "host": "Alamat IP",
+          "name": "Nama",
+          "password": "Kata sandi (opsional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Gagal terhubung ke perangkat.",
+      "invalid_auth": "Autentikasi gagal. Periksa kata sandi."
+    },
+    "abort": {
+      "already_configured": "Perangkat ini sudah dikonfigurasi."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Warna LED (status NYALA)"
+      },
+      "color_off": {
+        "name": "Warna LED (status MATI)"
+      },
+      "color_independent": {
+        "name": "Independen dari relai"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Mode malam LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Kecerahan malam LED"
+      },
+      "power_brightness": {
+        "name": "Kecerahan LED (mode power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Awal mode malam LED"
+      },
+      "night_end": {
+        "name": "Akhir mode malam LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Mode LED",
+        "state": {
+          "off": "Mati",
+          "power": "Power",
+          "switch": "Sakelar",
+          "independent": "Independen dari relai"
+        }
+      }
+    }
+  }
+}

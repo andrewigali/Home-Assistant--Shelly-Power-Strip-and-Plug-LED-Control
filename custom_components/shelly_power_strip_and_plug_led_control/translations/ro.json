@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Introdu adresa IP locală a dispozitivului Shelly (Power Strip Gen4, Plug S sau alt model cu inel LED). Numele este opțional.",
+        "data": {
+          "host": "Adresă IP",
+          "name": "Nume",
+          "password": "Parolă (opțional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nu s-a putut conecta la dispozitiv.",
+      "invalid_auth": "Autentificarea a eșuat. Verifică parola."
+    },
+    "abort": {
+      "already_configured": "Acest dispozitiv este deja configurat."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Culoare LED (stare PORNIT)"
+      },
+      "color_off": {
+        "name": "Culoare LED (stare OPRIT)"
+      },
+      "color_independent": {
+        "name": "Independent de releu"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Mod de noapte LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Luminozitate de noapte LED"
+      },
+      "power_brightness": {
+        "name": "Luminozitate LED (mod power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Începutul modului de noapte LED"
+      },
+      "night_end": {
+        "name": "Sfârșitul modului de noapte LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Mod LED",
+        "state": {
+          "off": "Oprit",
+          "power": "Power",
+          "switch": "Comutator",
+          "independent": "Independent de releu"
+        }
+      }
+    }
+  }
+}

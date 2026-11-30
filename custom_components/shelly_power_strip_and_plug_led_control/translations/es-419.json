@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Introduce la dirección IP local del dispositivo Shelly (Power Strip Gen4, Plug S u otro modelo con anillo LED). El nombre es opcional.",
+        "data": {
+          "host": "Dirección IP",
+          "name": "Nombre",
+          "password": "Contraseña (opcional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No se pudo conectar con el dispositivo.",
+      "invalid_auth": "Error de autenticación. Comprueba la contraseña."
+    },
+    "abort": {
+      "already_configured": "Este dispositivo ya está configurado."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Color del LED (estado ENCENDIDO)"
+      },
+      "color_off": {
+        "name": "Color del LED (estado APAGADO)"
+      },
+      "color_independent": {
+        "name": "Independiente del relé"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Modo nocturno del LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Brillo nocturno del LED"
+      },
+      "power_brightness": {
+        "name": "Brillo del LED (modo power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Inicio del modo nocturno del LED"
+      },
+      "night_end": {
+        "name": "Fin del modo nocturno del LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Modo del LED",
+        "state": {
+          "off": "Apagado",
+          "power": "Power",
+          "switch": "Interruptor",
+          "independent": "Independiente del relé"
+        }
+      }
+    }
+  }
+}

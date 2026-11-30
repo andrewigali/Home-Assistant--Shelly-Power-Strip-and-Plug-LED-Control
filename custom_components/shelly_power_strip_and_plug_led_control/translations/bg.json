@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Въведете локалния IP адрес на устройството Shelly (Power Strip Gen4, Plug S или друг модел с LED пръстен). Името не е задължително.",
+        "data": {
+          "host": "IP адрес",
+          "name": "Име",
+          "password": "Парола (по избор)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Неуспешна връзка с устройството.",
+      "invalid_auth": "Неуспешно удостоверяване. Проверете паролата."
+    },
+    "abort": {
+      "already_configured": "Това устройство вече е конфигурирано."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Цвят на LED (състояние ВКЛ.)"
+      },
+      "color_off": {
+        "name": "Цвят на LED (състояние ИЗКЛ.)"
+      },
+      "color_independent": {
+        "name": "Независимо от релето"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Нощен режим на LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Нощна яркост на LED"
+      },
+      "power_brightness": {
+        "name": "Яркост на LED (режим power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Начало на нощния режим на LED"
+      },
+      "night_end": {
+        "name": "Край на нощния режим на LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Режим на LED",
+        "state": {
+          "off": "Изкл.",
+          "power": "Power",
+          "switch": "Ключ",
+          "independent": "Независимо от релето"
+        }
+      }
+    }
+  }
+}

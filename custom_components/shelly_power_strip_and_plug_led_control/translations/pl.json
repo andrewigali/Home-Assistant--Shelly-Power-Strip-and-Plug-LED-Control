@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Wpisz lokalny adres IP urządzenia Shelly (Power Strip Gen4, Plug S lub inny model z pierścieniem LED). Nazwa jest opcjonalna.",
+        "data": {
+          "host": "Adres IP",
+          "name": "Nazwa",
+          "password": "Hasło (opcjonalne)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z urządzeniem.",
+      "invalid_auth": "Uwierzytelnianie nie powiodło się. Sprawdź hasło."
+    },
+    "abort": {
+      "already_configured": "To urządzenie jest już skonfigurowane."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Kolor LED (stan WŁĄCZONY)"
+      },
+      "color_off": {
+        "name": "Kolor LED (stan WYŁĄCZONY)"
+      },
+      "color_independent": {
+        "name": "Niezależny od przekaźnika"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Tryb nocny LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Jasność nocna LED"
+      },
+      "power_brightness": {
+        "name": "Jasność LED (tryb power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Początek trybu nocnego LED"
+      },
+      "night_end": {
+        "name": "Koniec trybu nocnego LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Tryb LED",
+        "state": {
+          "off": "Wyłączony",
+          "power": "Power",
+          "switch": "Przełącznik",
+          "independent": "Niezależny od przekaźnika"
+        }
+      }
+    }
+  }
+}

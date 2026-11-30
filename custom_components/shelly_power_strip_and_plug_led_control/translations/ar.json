@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "أدخل عنوان IP المحلي لجهاز Shelly (‏Power Strip Gen4 أو Plug S أو طراز آخر بحلقة LED). الاسم اختياري.",
+        "data": {
+          "host": "عنوان IP",
+          "name": "الاسم",
+          "password": "كلمة المرور (اختياري)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "فشل الاتصال بالجهاز.",
+      "invalid_auth": "فشلت المصادقة. تحقق من كلمة المرور."
+    },
+    "abort": {
+      "already_configured": "هذا الجهاز مهيأ بالفعل."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "لون LED (حالة التشغيل)"
+      },
+      "color_off": {
+        "name": "لون LED (حالة الإيقاف)"
+      },
+      "color_independent": {
+        "name": "مستقل عن المرحل"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "وضع الليل لـ LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "سطوع LED الليلي"
+      },
+      "power_brightness": {
+        "name": "سطوع LED (وضع power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "بداية وضع الليل لـ LED"
+      },
+      "night_end": {
+        "name": "نهاية وضع الليل لـ LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "وضع LED",
+        "state": {
+          "off": "إيقاف",
+          "power": "Power",
+          "switch": "مفتاح",
+          "independent": "مستقل عن المرحل"
+        }
+      }
+    }
+  }
+}

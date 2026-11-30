@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Shellyデバイス(Power Strip Gen4、Plug S、またはLEDリング付きの他のモデル)のローカルIPアドレスを入力してください。名前は任意です。",
+        "data": {
+          "host": "IPアドレス",
+          "name": "名前",
+          "password": "パスワード(任意)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "デバイスに接続できませんでした。",
+      "invalid_auth": "認証に失敗しました。パスワードを確認してください。"
+    },
+    "abort": {
+      "already_configured": "このデバイスはすでに設定されています。"
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LEDの色(オン状態)"
+      },
+      "color_off": {
+        "name": "LEDの色(オフ状態)"
+      },
+      "color_independent": {
+        "name": "リレーから独立"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LEDナイトモード"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LEDナイト輝度"
+      },
+      "power_brightness": {
+        "name": "LED輝度(パワーモード)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LEDナイトモード開始"
+      },
+      "night_end": {
+        "name": "LEDナイトモード終了"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LEDモード",
+        "state": {
+          "off": "オフ",
+          "power": "パワー",
+          "switch": "スイッチ",
+          "independent": "リレーから独立"
+        }
+      }
+    }
+  }
+}

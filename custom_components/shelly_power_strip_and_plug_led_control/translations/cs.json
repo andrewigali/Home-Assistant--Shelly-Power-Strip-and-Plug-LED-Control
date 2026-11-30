@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Zadejte místní IP adresu zařízení Shelly (Power Strip Gen4, Plug S nebo jiný model s LED prstencem). Název je volitelný.",
+        "data": {
+          "host": "IP adresa",
+          "name": "Název",
+          "password": "Heslo (volitelné)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nepodařilo se připojit k zařízení.",
+      "invalid_auth": "Ověření se nezdařilo. Zkontrolujte heslo."
+    },
+    "abort": {
+      "already_configured": "Toto zařízení je již nakonfigurováno."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Barva LED (stav ZAPNUTO)"
+      },
+      "color_off": {
+        "name": "Barva LED (stav VYPNUTO)"
+      },
+      "color_independent": {
+        "name": "Nezávislé na relé"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Noční režim LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Noční jas LED"
+      },
+      "power_brightness": {
+        "name": "Jas LED (režim power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Začátek nočního režimu LED"
+      },
+      "night_end": {
+        "name": "Konec nočního režimu LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Režim LED",
+        "state": {
+          "off": "Vypnuto",
+          "power": "Power",
+          "switch": "Spínač",
+          "independent": "Nezávislé na relé"
+        }
+      }
+    }
+  }
+}

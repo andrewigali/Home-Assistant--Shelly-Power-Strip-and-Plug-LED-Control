@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Add meg a Shelly eszköz helyi IP-címét (Power Strip Gen4, Plug S vagy más LED-gyűrűs típus). A név megadása nem kötelező.",
+        "data": {
+          "host": "IP-cím",
+          "name": "Név",
+          "password": "Jelszó (opcionális)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nem sikerült csatlakozni az eszközhöz.",
+      "invalid_auth": "A hitelesítés sikertelen. Ellenőrizd a jelszót."
+    },
+    "abort": {
+      "already_configured": "Ez az eszköz már hozzá van adva."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED szín (bekapcsolt állapot)"
+      },
+      "color_off": {
+        "name": "LED szín (kikapcsolt állapot)"
+      },
+      "color_independent": {
+        "name": "Relé független"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED éjszakai mód"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED éjszakai fényerő"
+      },
+      "power_brightness": {
+        "name": "LED fényerő (power mód)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED éjszakai mód kezdete"
+      },
+      "night_end": {
+        "name": "LED éjszakai mód vége"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED mód",
+        "state": {
+          "off": "Ki",
+          "power": "Power",
+          "switch": "Kapcsoló",
+          "independent": "Relé független"
+        }
+      }
+    }
+  }
+}

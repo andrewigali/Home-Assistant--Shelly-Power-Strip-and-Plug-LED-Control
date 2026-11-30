@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Nhập địa chỉ IP cục bộ của thiết bị Shelly (Power Strip Gen4, Plug S hoặc model khác có vòng LED). Tên là tùy chọn.",
+        "data": {
+          "host": "Địa chỉ IP",
+          "name": "Tên",
+          "password": "Mật khẩu (tùy chọn)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Không thể kết nối với thiết bị.",
+      "invalid_auth": "Xác thực thất bại. Hãy kiểm tra mật khẩu."
+    },
+    "abort": {
+      "already_configured": "Thiết bị này đã được cấu hình."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Màu LED (trạng thái BẬT)"
+      },
+      "color_off": {
+        "name": "Màu LED (trạng thái TẮT)"
+      },
+      "color_independent": {
+        "name": "Độc lập với rơle"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Chế độ ban đêm của LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Độ sáng ban đêm của LED"
+      },
+      "power_brightness": {
+        "name": "Độ sáng LED (chế độ power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Bắt đầu chế độ ban đêm của LED"
+      },
+      "night_end": {
+        "name": "Kết thúc chế độ ban đêm của LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Chế độ LED",
+        "state": {
+          "off": "Tắt",
+          "power": "Power",
+          "switch": "Công tắc",
+          "independent": "Độc lập với rơle"
+        }
+      }
+    }
+  }
+}

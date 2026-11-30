@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Sláðu inn staðværa IP-tölu Shelly-tækisins (Power Strip Gen4, Plug S eða önnur gerð með LED-hring). Nafn er valfrjálst.",
+        "data": {
+          "host": "IP-tala",
+          "name": "Nafn",
+          "password": "Lykilorð (valfrjálst)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Mistókst að tengjast tækinu.",
+      "invalid_auth": "Auðkenning mistókst. Athugaðu lykilorðið."
+    },
+    "abort": {
+      "already_configured": "Þetta tæki er þegar stillt."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Litur LED (KVEIKT staða)"
+      },
+      "color_off": {
+        "name": "Litur LED (SLÖKKT staða)"
+      },
+      "color_independent": {
+        "name": "Óháð liða"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Næturstilling LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Næturbirta LED"
+      },
+      "power_brightness": {
+        "name": "Birta LED (power-stilling)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Upphaf næturstillingar LED"
+      },
+      "night_end": {
+        "name": "Lok næturstillingar LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED-stilling",
+        "state": {
+          "off": "Slökkt",
+          "power": "Power",
+          "switch": "Rofi",
+          "independent": "Óháð liða"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Введіть локальну IP-адресу пристрою Shelly (Power Strip Gen4, Plug S або інша модель зі світлодіодним кільцем). Ім'я необов'язкове.",
+        "data": {
+          "host": "IP-адреса",
+          "name": "Ім'я",
+          "password": "Пароль (необов'язково)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Не вдалося підключитися до пристрою.",
+      "invalid_auth": "Помилка автентифікації. Перевірте пароль."
+    },
+    "abort": {
+      "already_configured": "Цей пристрій уже налаштовано."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Колір світлодіода (стан УВІМК.)"
+      },
+      "color_off": {
+        "name": "Колір світлодіода (стан ВИМК.)"
+      },
+      "color_independent": {
+        "name": "Незалежно від реле"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Нічний режим світлодіода"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Нічна яскравість світлодіода"
+      },
+      "power_brightness": {
+        "name": "Яскравість світлодіода (режим power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Початок нічного режиму світлодіода"
+      },
+      "night_end": {
+        "name": "Кінець нічного режиму світлодіода"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Режим світлодіода",
+        "state": {
+          "off": "Вимк.",
+          "power": "Power",
+          "switch": "Перемикач",
+          "independent": "Незалежно від реле"
+        }
+      }
+    }
+  }
+}

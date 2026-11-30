@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Sisestage Shelly seadme kohalik IP-aadress (Power Strip Gen4, Plug S või muu LED-rõngaga mudel). Nimi on valikuline.",
+        "data": {
+          "host": "IP-aadress",
+          "name": "Nimi",
+          "password": "Parool (valikuline)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Seadmega ühenduse loomine ebaõnnestus.",
+      "invalid_auth": "Autentimine ebaõnnestus. Kontrollige parooli."
+    },
+    "abort": {
+      "already_configured": "See seade on juba seadistatud."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED-i värv (SISSE olek)"
+      },
+      "color_off": {
+        "name": "LED-i värv (VÄLJA olek)"
+      },
+      "color_independent": {
+        "name": "Releest sõltumatu"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED-i öörežiim"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED-i öine eredus"
+      },
+      "power_brightness": {
+        "name": "LED-i eredus (power-režiim)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED-i öörežiimi algus"
+      },
+      "night_end": {
+        "name": "LED-i öörežiimi lõpp"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED-režiim",
+        "state": {
+          "off": "Väljas",
+          "power": "Power",
+          "switch": "Lüliti",
+          "independent": "Releest sõltumatu"
+        }
+      }
+    }
+  }
+}

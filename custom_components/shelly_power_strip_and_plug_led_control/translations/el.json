@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Εισαγάγετε την τοπική διεύθυνση IP της συσκευής Shelly (Power Strip Gen4, Plug S ή άλλο μοντέλο με δακτύλιο LED). Το όνομα είναι προαιρετικό.",
+        "data": {
+          "host": "Διεύθυνση IP",
+          "name": "Όνομα",
+          "password": "Κωδικός πρόσβασης (προαιρετικό)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Αποτυχία σύνδεσης με τη συσκευή.",
+      "invalid_auth": "Ο έλεγχος ταυτότητας απέτυχε. Ελέγξτε τον κωδικό πρόσβασης."
+    },
+    "abort": {
+      "already_configured": "Αυτή η συσκευή έχει ήδη ρυθμιστεί."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Χρώμα LED (κατάσταση ΕΝΕΡΓΟ)"
+      },
+      "color_off": {
+        "name": "Χρώμα LED (κατάσταση ΑΝΕΝΕΡΓΟ)"
+      },
+      "color_independent": {
+        "name": "Ανεξάρτητο από το ρελέ"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Νυχτερινή λειτουργία LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Νυχτερινή φωτεινότητα LED"
+      },
+      "power_brightness": {
+        "name": "Φωτεινότητα LED (λειτουργία power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Έναρξη νυχτερινής λειτουργίας LED"
+      },
+      "night_end": {
+        "name": "Λήξη νυχτερινής λειτουργίας LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Λειτουργία LED",
+        "state": {
+          "off": "Ανενεργό",
+          "power": "Power",
+          "switch": "Διακόπτης",
+          "independent": "Ανεξάρτητο από το ρελέ"
+        }
+      }
+    }
+  }
+}

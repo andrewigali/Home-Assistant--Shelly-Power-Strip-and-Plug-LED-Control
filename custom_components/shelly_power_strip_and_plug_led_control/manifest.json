@@ -1,0 +1,12 @@
+{
+  "domain": "shelly_power_strip_and_plug_led_control",
+  "name": "Shelly Power Strip and Plug LED Control",
+  "version": "0.0.1",
+  "documentation": "https://github.com/YOUR_GITHUB_USER/shelly_power_strip_and_plug_led_control",
+  "issue_tracker": "https://github.com/YOUR_GITHUB_USER/shelly_power_strip_and_plug_led_control/issues",
+  "codeowners": [],
+  "config_flow": true,
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": []
+}

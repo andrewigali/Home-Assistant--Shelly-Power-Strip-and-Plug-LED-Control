@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Anna Shelly-laitteen paikallinen IP-osoite (Power Strip Gen4, Plug S tai muu LED-renkaalla varustettu malli). Nimi on valinnainen.",
+        "data": {
+          "host": "IP-osoite",
+          "name": "Nimi",
+          "password": "Salasana (valinnainen)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Yhteyden muodostaminen laitteeseen epäonnistui.",
+      "invalid_auth": "Todennus epäonnistui. Tarkista salasana."
+    },
+    "abort": {
+      "already_configured": "Tämä laite on jo määritetty."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LEDin väri (PÄÄLLÄ-tila)"
+      },
+      "color_off": {
+        "name": "LEDin väri (POIS-tila)"
+      },
+      "color_independent": {
+        "name": "Releestä riippumaton"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LEDin yötila"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LEDin yökirkkaus"
+      },
+      "power_brightness": {
+        "name": "LEDin kirkkaus (power-tila)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LEDin yötilan alku"
+      },
+      "night_end": {
+        "name": "LEDin yötilan loppu"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED-tila",
+        "state": {
+          "off": "Pois",
+          "power": "Power",
+          "switch": "Kytkin",
+          "independent": "Releestä riippumaton"
+        }
+      }
+    }
+  }
+}

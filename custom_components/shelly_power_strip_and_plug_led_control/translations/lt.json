@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Įveskite vietinį Shelly įrenginio IP adresą (Power Strip Gen4, Plug S arba kitas modelis su LED žiedu). Pavadinimas neprivalomas.",
+        "data": {
+          "host": "IP adresas",
+          "name": "Pavadinimas",
+          "password": "Slaptažodis (neprivaloma)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nepavyko prisijungti prie įrenginio.",
+      "invalid_auth": "Autentifikavimas nepavyko. Patikrinkite slaptažodį."
+    },
+    "abort": {
+      "already_configured": "Šis įrenginys jau sukonfigūruotas."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED spalva (ĮJUNGTA būsena)"
+      },
+      "color_off": {
+        "name": "LED spalva (IŠJUNGTA būsena)"
+      },
+      "color_independent": {
+        "name": "Nepriklausomas nuo relės"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED naktinis režimas"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED naktinis ryškumas"
+      },
+      "power_brightness": {
+        "name": "LED ryškumas (power režimas)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED naktinio režimo pradžia"
+      },
+      "night_end": {
+        "name": "LED naktinio režimo pabaiga"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED režimas",
+        "state": {
+          "off": "Išjungta",
+          "power": "Power",
+          "switch": "Jungiklis",
+          "independent": "Nepriklausomas nuo relės"
+        }
+      }
+    }
+  }
+}

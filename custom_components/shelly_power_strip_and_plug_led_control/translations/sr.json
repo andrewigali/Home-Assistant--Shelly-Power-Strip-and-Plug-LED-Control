@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Унесите локалну IP адресу Shelly уређаја (Power Strip Gen4, Plug S или други модел са LED прстеном). Назив је опционалан.",
+        "data": {
+          "host": "IP адреса",
+          "name": "Назив",
+          "password": "Лозинка (опционо)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Повезивање са уређајем није успело.",
+      "invalid_auth": "Аутентификација није успела. Проверите лозинку."
+    },
+    "abort": {
+      "already_configured": "Овај уређај је већ конфигурисан."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Боја LED-а (стање УКЉУЧЕНО)"
+      },
+      "color_off": {
+        "name": "Боја LED-а (стање ИСКЉУЧЕНО)"
+      },
+      "color_independent": {
+        "name": "Независно од релеја"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Ноћни режим LED-а"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Ноћна осветљеност LED-а"
+      },
+      "power_brightness": {
+        "name": "Осветљеност LED-а (power режим)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Почетак ноћног режима LED-а"
+      },
+      "night_end": {
+        "name": "Крај ноћног режима LED-а"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Режим LED-а",
+        "state": {
+          "off": "Искључено",
+          "power": "Power",
+          "switch": "Прекидач",
+          "independent": "Независно од релеја"
+        }
+      }
+    }
+  }
+}

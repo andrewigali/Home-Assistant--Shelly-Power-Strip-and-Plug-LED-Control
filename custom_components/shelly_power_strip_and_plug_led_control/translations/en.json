@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Enter the local IP address of the Shelly device (Power Strip Gen4, Plug S or another model with an LED ring). The name is optional.",
+        "data": {
+          "host": "IP address",
+          "name": "Name",
+          "password": "Password (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the device.",
+      "invalid_auth": "Authentication failed. Check the password."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED colour (ON state)"
+      },
+      "color_off": {
+        "name": "LED colour (OFF state)"
+      },
+      "color_independent": {
+        "name": "Relay independent"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED night mode"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED night brightness"
+      },
+      "power_brightness": {
+        "name": "LED brightness (power mode)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED night mode start"
+      },
+      "night_end": {
+        "name": "LED night mode end"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED mode",
+        "state": {
+          "off": "Off",
+          "power": "Power",
+          "switch": "Switch",
+          "independent": "Relay independent"
+        }
+      }
+    }
+  }
+}

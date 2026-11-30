@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Vnesite lokalni naslov IP naprave Shelly (Power Strip Gen4, Plug S ali drug model z obročem LED). Ime je izbirno.",
+        "data": {
+          "host": "Naslov IP",
+          "name": "Ime",
+          "password": "Geslo (izbirno)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Povezava z napravo ni uspela.",
+      "invalid_auth": "Preverjanje pristnosti ni uspelo. Preverite geslo."
+    },
+    "abort": {
+      "already_configured": "Ta naprava je že konfigurirana."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "Barva LED (stanje VKLOPLJENO)"
+      },
+      "color_off": {
+        "name": "Barva LED (stanje IZKLOPLJENO)"
+      },
+      "color_independent": {
+        "name": "Neodvisno od releja"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "Nočni način LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "Nočna svetlost LED"
+      },
+      "power_brightness": {
+        "name": "Svetlost LED (način power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "Začetek nočnega načina LED"
+      },
+      "night_end": {
+        "name": "Konec nočnega načina LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Način LED",
+        "state": {
+          "off": "Izklopljeno",
+          "power": "Power",
+          "switch": "Stikalo",
+          "independent": "Neodvisno od releja"
+        }
+      }
+    }
+  }
+}

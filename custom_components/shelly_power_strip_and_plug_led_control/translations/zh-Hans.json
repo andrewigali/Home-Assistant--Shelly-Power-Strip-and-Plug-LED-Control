@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "输入 Shelly 设备(Power Strip Gen4、Plug S 或其他带 LED 环的型号)的本地 IP 地址。名称为可选项。",
+        "data": {
+          "host": "IP 地址",
+          "name": "名称",
+          "password": "密码(可选)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到设备。",
+      "invalid_auth": "身份验证失败。请检查密码。"
+    },
+    "abort": {
+      "already_configured": "此设备已配置。"
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED 颜色(开启状态)"
+      },
+      "color_off": {
+        "name": "LED 颜色(关闭状态)"
+      },
+      "color_independent": {
+        "name": "独立于继电器"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED 夜间模式"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED 夜间亮度"
+      },
+      "power_brightness": {
+        "name": "LED 亮度(电源模式)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED 夜间模式开始时间"
+      },
+      "night_end": {
+        "name": "LED 夜间模式结束时间"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED 模式",
+        "state": {
+          "off": "关",
+          "power": "电源",
+          "switch": "开关",
+          "independent": "独立于继电器"
+        }
+      }
+    }
+  }
+}

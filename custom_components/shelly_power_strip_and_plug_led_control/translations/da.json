@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "Indtast den lokale IP-adresse på Shelly-enheden (Power Strip Gen4, Plug S eller en anden model med LED-ring). Navnet er valgfrit.",
+        "data": {
+          "host": "IP-adresse",
+          "name": "Navn",
+          "password": "Adgangskode (valgfri)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kunne ikke oprette forbindelse til enheden.",
+      "invalid_auth": "Godkendelsen mislykkedes. Kontroller adgangskoden."
+    },
+    "abort": {
+      "already_configured": "Denne enhed er allerede konfigureret."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED-farve (tilstand TÆNDT)"
+      },
+      "color_off": {
+        "name": "LED-farve (tilstand SLUKKET)"
+      },
+      "color_independent": {
+        "name": "Relæuafhængig"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED-natfunktion"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED-natlysstyrke"
+      },
+      "power_brightness": {
+        "name": "LED-lysstyrke (power-tilstand)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED-natfunktion start"
+      },
+      "night_end": {
+        "name": "LED-natfunktion slut"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED-tilstand",
+        "state": {
+          "off": "Fra",
+          "power": "Power",
+          "switch": "Kontakt",
+          "independent": "Relæuafhængig"
+        }
+      }
+    }
+  }
+}

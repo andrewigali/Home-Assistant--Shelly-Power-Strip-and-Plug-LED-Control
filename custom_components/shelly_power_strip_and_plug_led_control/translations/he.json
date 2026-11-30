@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "הזן את כתובת ה-IP המקומית של התקן Shelly (‏Power Strip Gen4,‏ Plug S או דגם אחר עם טבעת LED). השם אינו חובה.",
+        "data": {
+          "host": "כתובת IP",
+          "name": "שם",
+          "password": "סיסמה (אופציונלי)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "החיבור להתקן נכשל.",
+      "invalid_auth": "האימות נכשל. בדוק את הסיסמה."
+    },
+    "abort": {
+      "already_configured": "התקן זה כבר מוגדר."
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "צבע LED (מצב פועל)"
+      },
+      "color_off": {
+        "name": "צבע LED (מצב כבוי)"
+      },
+      "color_independent": {
+        "name": "בלתי תלוי ברלה"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "מצב לילה של LED"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "בהירות לילה של LED"
+      },
+      "power_brightness": {
+        "name": "בהירות LED (מצב power)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "תחילת מצב לילה של LED"
+      },
+      "night_end": {
+        "name": "סיום מצב לילה של LED"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "מצב LED",
+        "state": {
+          "off": "כבוי",
+          "power": "Power",
+          "switch": "מתג",
+          "independent": "בלתי תלוי ברלה"
+        }
+      }
+    }
+  }
+}

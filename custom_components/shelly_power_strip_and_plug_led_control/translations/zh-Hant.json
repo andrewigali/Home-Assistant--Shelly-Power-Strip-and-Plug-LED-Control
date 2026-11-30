@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shelly Power Strip and Plug LED Control",
+        "description": "輸入 Shelly 裝置(Power Strip Gen4、Plug S 或其他附 LED 環的型號)的本機 IP 位址。名稱為選填。",
+        "data": {
+          "host": "IP 位址",
+          "name": "名稱",
+          "password": "密碼(選填)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "無法連線至裝置。",
+      "invalid_auth": "驗證失敗。請檢查密碼。"
+    },
+    "abort": {
+      "already_configured": "此裝置已設定。"
+    }
+  },
+  "entity": {
+    "light": {
+      "color_on": {
+        "name": "LED 顏色(開啟狀態)"
+      },
+      "color_off": {
+        "name": "LED 顏色(關閉狀態)"
+      },
+      "color_independent": {
+        "name": "獨立於繼電器"
+      }
+    },
+    "switch": {
+      "night_mode": {
+        "name": "LED 夜間模式"
+      }
+    },
+    "number": {
+      "night_brightness": {
+        "name": "LED 夜間亮度"
+      },
+      "power_brightness": {
+        "name": "LED 亮度(電源模式)"
+      }
+    },
+    "time": {
+      "night_start": {
+        "name": "LED 夜間模式開始時間"
+      },
+      "night_end": {
+        "name": "LED 夜間模式結束時間"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "LED 模式",
+        "state": {
+          "off": "關",
+          "power": "電源",
+          "switch": "開關",
+          "independent": "獨立於繼電器"
+        }
+      }
+    }
+  }
+}
